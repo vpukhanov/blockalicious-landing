@@ -29,7 +29,6 @@ export default function Home() {
                   servers, no analytics, no data collection
                 </p>
                 <p>Keyboard shortcuts, instant changes, local storage only</p>
-                <p className="text-sm">Free and open source</p>
               </div>
 
               <div className="flex flex-col sm:flex-row gap-4 pt-4">
@@ -39,7 +38,7 @@ export default function Home() {
                   rel="noopener noreferrer"
                   className="group inline-flex items-center justify-center px-6 py-3 bg-foreground text-background font-[family-name:var(--font-body)] font-semibold rounded-lg hover:bg-accent hover:text-foreground transition-all duration-300"
                 >
-                  Download for iOS & macOS
+                  Get for iOS & macOS
                   <span className="inline-block ml-2 transition-transform group-hover:translate-x-1">
                     →
                   </span>

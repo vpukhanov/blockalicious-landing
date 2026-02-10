@@ -36,7 +36,7 @@ export default function Privacy() {
                 Privacy Policy
               </h1>
               <p className="text-sm text-muted font-[family-name:var(--font-body)]">
-                Published January 30, 2026
+                Published February 10th, 2026
               </p>
             </header>
 
@@ -47,10 +47,15 @@ export default function Privacy() {
               </p>
 
               <p className="text-lg leading-relaxed text-muted">
-                The app works entirely offline and does not access the internet.
-                All blocking happens on-device through Safari&apos;s native
-                content blocker API. Your blocked website list is stored locally
-                on your device.
+                Domain blocking works entirely offline and does not access the
+                internet, the list of domains you entered is stored locally on
+                your device. All blocking happens on-device through
+                Safari&apos;s native content blocker API.
+              </p>
+
+              <p className="text-lg leading-relaxed text-muted">
+                Blockalicious displays icons (favicons) of the listed domains by
+                loading them from the target website when possible.
               </p>
             </div>
           </article>

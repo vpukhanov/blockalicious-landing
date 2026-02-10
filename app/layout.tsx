@@ -18,7 +18,7 @@ const manrope = Manrope({
 export const metadata: Metadata = {
   title: "Blockalicious - Privacy-First Website Blocker for Safari",
   description:
-    "Block distracting websites in Safari without compromising your privacy. On-device blocking, no data collection, completely free.",
+    "Block distracting websites in Safari without compromising your privacy. On-device blocking and no data collection.",
 };
 
 export default function RootLayout({
